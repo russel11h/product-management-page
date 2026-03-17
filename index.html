@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Management Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <h1>Product Management</h1>
+      <p class="subtitle">Adjust the quantity to see the total price update instantly.</p>
+
+      <div class="price-box">
+        <span class="label">Unit Price</span>
+        <span class="value">৳<span id="unit-price">1000</span></span>
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantity</label>
+        <input
+          type="number"
+          id="quantity"
+          name="quantity"
+          min="0"
+          step="1"
+          value="0"
+          placeholder="Enter quantity"
+        />
+        <small id="error-message" class="error-message" aria-live="polite"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="total-price">Total Price</label>
+        <input type="text" id="total-price" name="total-price" value="৳0" readonly />
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
